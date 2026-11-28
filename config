@@ -1,0 +1,13 @@
+theme = Nooby
+font-family = "CommitMono Nerd Font"
+background = 000000
+foreground = FFFFFF
+selection-foreground = 000000
+selection-background = FFFFFF
+cursor-color = FFFFFF
+shell-integration-features = no-cursor
+cursor-style = block_hollow
+cursor-style-blink = false
+background-opacity = 0.8
+background-blur = true
+custom-shader = cursor-warp.glsl
